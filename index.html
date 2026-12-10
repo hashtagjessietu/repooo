@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE HUMAN WORSHIPPER</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #171613;
+  color: #e5dcc9;
+  font-family: Georgia, serif;
+}
+
+.scene {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 35px 15px;
+  background:
+    radial-gradient(ellipse at center, #39352e 0%, #171613 75%);
+  position: relative;
+}
+
+.title, .instruction {
+  z-index: 2;
+  letter-spacing: 6px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.title {
+  margin-top: 5px;
+}
+
+.instruction {
+  margin-bottom: 5px;
+  letter-spacing: 4px;
+  font-size: 10px;
+  opacity: .65;
+}
+
+.character {
+  height: min(75vh, 650px);
+  width: auto;
+  max-width: 90vw;
+  overflow: visible;
+  transform-origin: 50% 50%;
+}
+
+#creature {
+  transform-origin: 50% 50%;
+}
+
+#face {
+  transform-origin: 50% 50%;
+}
+
+.eye {
+  transition: transform .12s ease;
+}
+
+.grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: .13;
+  background-image:
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.scanlines {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: .12;
+  background: repeating-linear-gradient(
+    transparent 0px,
+    transparent 3px,
+    #000 4px
+  );
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="scene">
+  <div class="title">THE HUMAN WORSHIPPER</div>
+
+  <svg class="character" viewBox="0 0 360 760"
+       xmlns="http://www.w3.org/2000/svg">
+
+    <g id="creature">
+
+      <!-- 紅色靴子 -->
+      <g fill="#501713" stroke="#260d0b" stroke-width="5">
+        <path d="M135 680 L174 680 L176 721
+          Q178 739 158 741 L111 741
+          Q94 737 111 718 L130 698 Z"/>
+        <path d="M190 680 L225 680 L230 715
+          Q250 731 236 741 L190 741
+          Q177 736 183 719 Z"/>
+      </g>
+
+      <!-- 細長雙腿 -->
+      <g stroke="#080807" stroke-width="17" stroke-linecap="round">
+        <path d="M151 535 L146 691"/>
+        <path d="M207 535 L212 691"/>
+      </g>
+
+      <!-- 黑色身體與洋裝 -->
+      <path fill="#080807" d="
+        M151 204
+        Q180 193 209 204
+        L223 226
+        L251 244
+        L247 420
+        Q245 473 264 545
+        Q180 568 96 545
+        Q115 473 113 420
+        L109 244
+        L137 226 Z"/>
+
+      <!-- 肩膀與軀幹的不規則輪廓 -->
+      <path fill="#080807" d="
+        M138 220 Q180 208 222 220
+        L235 279 L221 350
+        L235 412 L125 412
+        L139 350 L125 279 Z"/>
+
+      <!-- 細長手臂 -->
+      <g fill="none" stroke="#080807"
+         stroke-width="17" stroke-linecap="round">
+        <path d="M124 245 Q102 320 91 415 L76 500"/>
+        <path d="M236 245 Q258 320 269 415 L284 500"/>
+      </g>
+
+      <!-- 蒼白色雙手 -->
+      <g fill="#e9d8b8" stroke="#b9a68a"
+         stroke-width="2" stroke-linecap="round">
+        <path d="M76 491 Q64 503 61 523
+          L51 548 Q48 559 54 559
+          Q60 557 69 535
+          L65 565 Q65 574 71 571
+          L82 537 L79 568 Q80 576 86 570
+          L92 537 L95 558 Q100 565 103 555
+          L96 514 Q90 495 76 491 Z"/>
+
+        <path d="M284 491 Q296 503 299 523
+          L309 548 Q312 559 306 559
+          Q300 557 291 535
+          L295 565 Q295 574 289 571
+          L278 537 L281 568 Q280 576 274 570
+          L268 537 L265 558 Q260 565 257 555
+          L264 514 Q270 495 284 491 Z"/>
+      </g>
+
+      <!-- 細長脖子 -->
+      <path fill="#080807"
+        d="M164 170 L196 170 L193 236 L167 236 Z"/>
+
+      <!-- 太陽狀頭部 -->
+      <path id="sun" fill="#e8d8bb" stroke="#bda98d"
+        stroke-width="3" stroke-linejoin="round"
+        d="
+        M180 10
+        Q195 38 207 42
+        Q222 19 231 25
+        Q233 48 250 57
+        Q278 48 280 63
+        Q266 82 277 94
+        Q309 98 306 111
+        Q282 125 288 140
+        Q316 160 304 171
+        Q278 169 269 185
+        Q281 214 264 218
+        Q246 196 231 207
+        Q229 238 213 237
+        Q203 211 188 215
+        Q175 242 160 232
+        Q161 205 144 202
+        Q119 222 109 207
+        Q125 181 111 170
+        Q80 177 77 162
+        Q100 143 90 128
+        Q62 116 72 101
+        Q99 97 102 80
+        Q84 55 99 48
+        Q120 64 136 51
+        Q136 23 151 25
+        Q163 47 176 42 Z"/>
+
+      <!-- 臉部 -->
+      <g id="face">
+        <ellipse class="eye" id="eyeL"
+          cx="145" cy="111" rx="10" ry="8" fill="#100e0c"/>
+        <ellipse class="eye" id="eyeR"
+          cx="211" cy="111" rx="10" ry="8" fill="#100e0c"/>
+
+        <path d="M178 112 L164 145 Q179 151 194 145 Z"
+          fill="#c88e87"/>
+
+        <path d="M157 168 Q180 165 203 168"
+          fill="none" stroke="#543b35" stroke-width="4"/>
+      </g>
+
+    </g>
+  </svg>
+
+  <div class="instruction">MOVE YOUR MOUSE TO OBSERVE</div>
+</main>
+
+<div class="grain"></div>
+<div class="scanlines"></div>
+
+<script>
+const scene = document.querySelector(".scene");
+const face = document.querySelector("#face");
+const creature = document.querySelector("#creature");
+const eyeL = document.querySelector("#eyeL");
+const eyeR = document.querySelector("#eyeR");
+
+document.addEventListener("mousemove", (event) => {
+  const rect = face.getBoundingClientRect();
+
+  const x = event.clientX - (rect.left + rect.width / 2);
+  const y = event.clientY - (rect.top + rect.height / 2);
+
+  const moveX = Math.max(-3, Math.min(3, x / 60));
+  const moveY = Math.max(-2, Math.min(2, y / 60));
+
+  eyeL.style.transform = `translate(${moveX}px, ${moveY}px)`;
+  eyeR.style.transform = `translate(${moveX}px, ${moveY}px)`;
+});
+
+creature.addEventListener("click", () => {
+  creature.animate([
+    { transform: "rotate(0deg)" },
+    { transform: "rotate(3deg)" },
+    { transform: "rotate(-3deg)" },
+    { transform: "rotate(0deg)" }
+  ], {
+    duration: 500
+  });
+});
+</script>
+
+</body>
+</html>
