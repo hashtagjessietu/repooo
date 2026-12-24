@@ -81,3 +81,4 @@ const STORY = {
     end: 'Its wings were folded for too long and no longer open. It feels this makes it more human.',
   },
 };
+

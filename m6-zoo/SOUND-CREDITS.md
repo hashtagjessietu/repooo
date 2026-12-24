@@ -18,3 +18,4 @@
 | 電話拿起、掛上（合成的一部分） | Mouse Click_Sequence.wav | Hupguy | http://www.freesound.org/people/Hupguy/sounds/138257/ | CC0 |
 
 其餘聲音（刷布、假牙碰撞、電話線路、拉燈繩、燈絲、房間底噪、小鴨、唱片音樂）以程式合成；唱片圓舞曲為原創旋律。
+
